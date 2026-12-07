@@ -1,1 +1,59 @@
+name: Build OdakKalkan iOS IPA
 
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main, master ]
+
+jobs:
+  build-ipa:
+    runs-on: macos-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Build OdakKalkan JS filter bundle & AppIcon
+        run: |
+          npm run build
+          npm test
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate Xcode project
+        working-directory: ios-app
+        run: xcodegen generate
+
+      - name: Build unsigned iOS .app
+        working-directory: ios-app
+        run: |
+          xcodebuild \
+            -project OdakKalkan.xcodeproj \
+            -scheme OdakKalkanApp \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGNING_ALLOWED=NO \
+            build
+
+      - name: Package unsigned OdakKalkan.ipa
+        run: |
+          mkdir -p dist/ipa/Payload
+          cp -R ios-app/build/Build/Products/Release-iphoneos/OdakKalkanApp.app dist/ipa/Payload/
+          cd dist/ipa
+          zip -r -9 OdakKalkan.ipa Payload
+          ls -lh OdakKalkan.ipa
+
+      - name: Upload OdakKalkan.ipa Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: OdakKalkan-iOS-IPA
+          path: dist/ipa/OdakKalkan.ipa
+          retention-days: 30
