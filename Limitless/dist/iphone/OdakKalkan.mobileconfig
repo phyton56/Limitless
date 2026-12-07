@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>PayloadContent</key>
+  <array>
+    <dict>
+      <key>FullScreen</key>
+      <false/>
+      <key>Icon</key>
+      <data>iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAFOElEQVR42u3TWXNVVRAF4P5TBEyCZJ7n3MzDjRhkEA0BBwZRBP8YgxKiEiIGIsgQNQQxhEF4XhaUVYllaJJzz9r73NvdVd9r9159+sj5Hd/A2SXnd5yDs0sulJ2Ds0sulJ2Fs0sulp2Fs0su7vwazi4/AOsHcGnnGTi75NKuM3B2ybe7voKzyw/A+gF8986XcHb5AfgBnIazSy6Xn4azSy6XfwFnl8yUn4KzS2YqTsHZJTMVJ+HskisVJ+HskiuVJ+DsktnKE3B2yWzlcTi7ZHb3cTi75Pvdn8PZFeQAvJIX/QB+ePczsHklL/a38QPwA/gUbF6FHAD328iPez4Bm1fyYn8bPwDrB3B1zzGweSUv9reRq1XHwKYGDDA/62LuR+aqjoJNqxDzsy7mfmSu+ijY1IAB5mddzP3IXPU02PSA0+bF3I9cq54Gm1Yh5mddzP3ItZojYFMDBpifdTH3I/M1R8CmVYj5WRdzPzJfMwU2PeCUeTH3I/O1U2BTAwaYHzNj1vcjP9V+DDatQsyPmW8rGWPuxw/A+gFcr/sIbFqFmL/VNzHybaVvzP3I9brDYNMDHkbsNxT6tkL7xNxPSR9AmlWyB/Bz/Ydg0yr0vEIrybys7WejkjuAELWduVn8Qf5zAAv1h8CmVag5aVcx7mczstBwCGxqwAAzaEdQRPt5E1loOAg2PSC3f5J5afeLvR+N3Gg4CDatmL0LncPsHWo/byM3Gg+ATQ1I6ptG/1Bz2O/XyM3GA2DTitGz0N6h54XKsBm52bgfbHrA9HsW0jfGzNA5NpLFpv1g0yrtfkl7xpwdK8srstj0Adj0gPH7Wc4ji037wKYHjN/Pch75pXkf2LSK2cszvT6ASbDpAeP18kyTkFvNk2DTKq1eIXKw3pLmfrZLbrW8DzY1YEq9QuRgvSXN/WxXUR1AzEWVai653bIXbFrF6OO51snt1r1gUwNG6OO51smvre+BTasYfTzXOj8A8wfQNgE2NWBKvULkYL0lzf1sl9xpmwCbVmn1CpGD9ZY097NdcqctDzY9YLxenikPudueB5tWMXt5ptcHMA42PWD8fpbzyN32MbDpAeP3s5xH7nWMgU2rtPsl7Rlzdqwsr8i9jlGw6QHT71lI3xgzQ+fYSO53jIJNK0bPQnuHnhcqw2bkfucI2NSApL5p9A81h/1+jSx1joBNK2bvQucwe4faz9vIUucw2PSA3P5J5qXdL/Z+NLLUNQw2NWCAGawqpv28ifzWNQQ2rULNSbuKcT+bKakDCHUExbyf/x3A792DYNMq9LxCqxT2s1FJHgDjEEpxP/8ewADY9IADiP2GLL+NPVv+6OkHm1Yh5m/1TVl6S6g3mT2ALIl6AMs9fWDTKsT8rIu5H1nu7QObGjDA/KyLuR9Z7s2BTQ+YMy/mfuRBbw5sWoWYn3Ux9yMPcr1gUwMGmJ91MfcjK7lesGkVYn7WxdyPrOR6wKYH7DEv5n5kpa8HbGrAAPOzLuZ+5GFfN9i0CjE/62LuRx72d4NNDRhgftbF3I/82d8FNq/kxf42fgDWD+DRQCfYvJIX+9vIo4EOsHkVcgDcb+MHYP0A/hpsB5tX8mJ/Gz8A6wewOtgGZ5esDrXB2SWrQ61wdsnjoVY4u+TxcAucXbI23AJnl6wNN8PZJWsjzXB2yZORJji75MlII5xd8nS0Ec4ueTraAGeXH4D1A3g2Vg9nlx+A9QN4PlYHZ5c8H6+Ds0v+Hq+Fs8sPwPwB5Gvg7JIX+Ro4u+RFvhrOLnk5UQ1nl7ycqIKz6x+KF6sjwcKXsgAAAABJRU5ErkJggg==</data>
+      <key>IgnoreManifestScope</key>
+      <true/>
+      <key>IsRemovable</key>
+      <true/>
+      <key>Label</key>
+      <string>Instagram (Odak)</string>
+      <key>PayloadDescription</key>
+      <string>Instagram (Odak) Ana Ekran Kisayolu</string>
+      <key>PayloadDisplayName</key>
+      <string>Instagram (Odak)</string>
+      <key>PayloadIdentifier</key>
+      <string>com.odakkalkan.webclip.instagram</string>
+      <key>PayloadType</key>
+      <string>com.apple.webClip.managed</string>
+      <key>PayloadUUID</key>
+      <string>4A1B8E10-7D21-4E2A-9F11-100000000001</string>
+      <key>PayloadVersion</key>
+      <integer>1</integer>
+      <key>Precomposed</key>
+      <true/>
+      <key>URL</key>
+      <string>https://www.instagram.com/?variant=following</string>
+    </dict>
+    <dict>
+      <key>FullScreen</key>
+      <false/>
+      <key>Icon</key>
+      <data>iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAADHElEQVR42u3Sd1IVQRTF4buPmZ48s2cVEybMCcWEilkREybUvRwLS98f1EPewEu3zzlV3wL69s9+dR2El/3sOggvBcAewI+ug/BSAOwBbHUdhJdttS2El31vWwgvBcAewLe2hfBSAOwBfG1bCC8FwB7Al7aF8FIA7AF8blsILwXAHsBm20J42WbTQHjZp6aB8LKPTQPhpQDYA/jQNBBeCoA9gPdNA+GlANgDeNc0EF4KgD2AjaaB8LKNuobwsrd1DeGlANgDWK9rCC8FwB7Am7qG8FIA7AG8rmsIL3tV1xBeCoA9gJd1DeGlANgDeFFV8G57MbxjFqIJ4N/0qT0DeF5V8G7YYnjXNEQbgCIYMYBnVQXv9loMb5wUigAUwn8CeFpV8K7PYnjvONEFoBB2BPCkquDdfhfD2w+KOgCFUMHWqgrejWsx3KIvWytLeDfOxXCPPuxxWcK7SSyGu4xCAZBHYI/KEt5NejHcaDf2sCzh3bQWw612UgDkEdhqWcK7WSyGu60qAEVgD8oS3s16nm+nAMhDsPtlCe/mad5upwDIQ7B7RQHv5nnzfjsFQPrxgwDuFgW8m6d5u50CIP78PwHcKQp4N+t5vp0CIP34QQArRQHvZrEY7raiAHg/fhDA7aKAd9NaDLfayW4VBbyb9GK40W4UAOnHDwJYLgp4N4nFcJdR2HKew7uxfnwE9+jDbuY5vBvXYrhFXwqA9OMHAdzIc3i338Xw9oOiDUCf/zeA63kO7/oshveOE1UA+vAhAVzLc3i312J446REHYA+eIQAruY5vBu2GN41DdEFoE/tGcCVLIN324vhHbNgOgJ5AJezDMJLAbAHcCnLILzsYpZBeCkA9gAuZBmElwJgD+B8lkF4KQD2AJayDMLLlkKA8LJzIUB4KQD2AM6GAOGlANgDOBMChJcCYA/gdAgQXgqAPYBTIUB42WIIEF62mKYQXnYyTSG8FAB7ACfSFMJLAbAHcDxNIbwUAHsAx9IUwksBsAdwNE0hvBQAewALaQrhZQtJAuFlR5IEwksBsAdwOEkgvBQAewCHkgTC6zefC+B0cHw+nAAAAABJRU5ErkJggg==</data>
+      <key>IgnoreManifestScope</key>
+      <true/>
+      <key>IsRemovable</key>
+      <true/>
+      <key>Label</key>
+      <string>YouTube (Odak)</string>
+      <key>PayloadDescription</key>
+      <string>YouTube (Odak) Ana Ekran Kisayolu</string>
+      <key>PayloadDisplayName</key>
+      <string>YouTube (Odak)</string>
+      <key>PayloadIdentifier</key>
+      <string>com.odakkalkan.webclip.youtube</string>
+      <key>PayloadType</key>
+      <string>com.apple.webClip.managed</string>
+      <key>PayloadUUID</key>
+      <string>4A1B8E10-7D21-4E2A-9F11-100000000002</string>
+      <key>PayloadVersion</key>
+      <integer>1</integer>
+      <key>Precomposed</key>
+      <true/>
+      <key>URL</key>
+      <string>https://m.youtube.com/feed/subscriptions</string>
+    </dict>
+    <dict>
+      <key>FullScreen</key>
+      <false/>
+      <key>Icon</key>
+      <data>iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAACxUlEQVR42u3Ua09aQRSF4Yk37ojWG4LaqiD2//+/1S9t0qaEDIfhePasd5L3I4Oz9yPp8v6nyLfEEADAIABAvgDuPkW+pendp8g3AACAIQCAAEAAIE8AG5FvaXq7EfkGAAAwBGsAk9uNyDcAAOBD5BsA7AHcfIh8AwAAGAIACABkC2At8i2Nb9Yi3wBgD+DbWuQbAADAEABAO/tzKgWwknNNTk3vB8ABBwDmAGqAkMbXKzlX8kR8fxpdr+TcMU6k9wPgiCcIgHc518bp8vsB0OIBgDmALkIAQObCAGAOoOQvRrcAXL3LuayFNfzcPvd9VQA4cGHhAQyv3uRczil1zz73tRUACi8MAOYAcu4FgAGAXfcDwAjAtu/pFoDZm5zLAlD4+7r0fgC0DKBrpeHsVc7lAaj3/QAAAACsAQxmr3Iu59T8fgAAAADeAC5/yLksABW/HwAAAAAAAAAAAAAAAAAAgB2A/vS7nMs5Nb8fAAAAAAAAAAAAAAAAAACAH4DJi5zLAlDx+wEAgPoXC4AdAHqTF9XQPmffz9Uyo20lp8VvWywATJff9BejQgDPilibJ+qMckos3x3A+FmR+ooTbUb7lFg+AAAAgLqWXxoPAIIAONavSNUALsZPilDOKXVPk3ujVg2A0ph8AIye1PWyllT4vqZ3RwsAAACA29LDAchZ2lfdBYBgvwL89/8HYKkI5S2uvXtqqSoAuxZ46OerBXA+WipKbZxI8yhROh8uFaVWAASaR4lStD+Y5ZsDOBYCx+X/BrBQxMouf2FbivzHs3xzAIcicF9+FQCaQGDxfwMYLFRj/yy80jeWKDEEcwBng4XIt3Q2eBT5BgAAMAQAEADIFUD/UeQbAAAwF/kGAHcAp/25yDcAAIAheAPozUW+pdPeg8g3AACAIQCAAEAAIEcAJ70HkW/p5OJe5BsAAMAQAEC2/QJzA6C4KBL3GAAAAABJRU5ErkJggg==</data>
+      <key>IgnoreManifestScope</key>
+      <true/>
+      <key>IsRemovable</key>
+      <true/>
+      <key>Label</key>
+      <string>TikTok (Odak)</string>
+      <key>PayloadDescription</key>
+      <string>TikTok (Odak) Ana Ekran Kisayolu</string>
+      <key>PayloadDisplayName</key>
+      <string>TikTok (Odak)</string>
+      <key>PayloadIdentifier</key>
+      <string>com.odakkalkan.webclip.tiktok</string>
+      <key>PayloadType</key>
+      <string>com.apple.webClip.managed</string>
+      <key>PayloadUUID</key>
+      <string>4A1B8E10-7D21-4E2A-9F11-100000000003</string>
+      <key>PayloadVersion</key>
+      <integer>1</integer>
+      <key>Precomposed</key>
+      <true/>
+      <key>URL</key>
+      <string>https://www.tiktok.com/following</string>
+    </dict>
+    <dict>
+      <key>FullScreen</key>
+      <false/>
+      <key>Icon</key>
+      <data>iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAADvklEQVR42u2S21YTURBE+wUIhAC/idyvCXf4CW8oCoKiKIqC4teVD1m8YZNMZiZ9TtVZa79lOt1V22b+HkHwYgqBXYD7IwhebOb+EIIXCSABFAK1ANN/DiF4kQAS4ACCFwlAL8DvAwheJIAEUAjcAtwdQPBi03f7ELxIAAmgELgFuN2H4MWmbvcheLGp2z0IXmzq1x4ELxJAAigECSCIBfi5C8GLBJAACkECCGIBbnYheLHWzS4iwPgi5G6tmx1EgFOA4edurR87iAClAAFylwASQAJIAAlALMD3bUSAUoAAuSchQJQdc7xLAkgABcUtwPU2IuAGFWTHHO+y1vUWIuAHtZUs0e+yyestRMB7UXbM8S6b/LaFCLhBBdkxx7skgARQUOQCdBABP6hOskS/yya/dhABN6ggO+Z4lwSQAAqKW4CrDiLgBhVkxxzvkgASoI0I+EG1kyX6Xda8aiMC3ouy42M7p36XNb+0EQE3qCA7PrZv6ndJgAH3lABEAhTZLQEBNhEBP6jevh/GflXfVTXW/LyJCLhB9fF9tN0GvatqshOg7GCfehIgoABlhdvLS1+Ay01EwA2q4PdV7FLGXoPuVybWvNxABPygin9f5h5F5pYxo0qyF6CssooWJwECCNDLnLKLT0aAiU8biID3ypjhzSr6XV13VUkYAYYhQa8v1/KzFKCfYqssPyEB1hEJP7Ry5vRe/vDvqBqb+LiOaLjhlTTnyfID7F8HIQUYpgRR9pYAJQZZV/lpCnCxjqi4YZY4q8i8qvetC5u4WENk/FDLmRVtzzoJL0AV4ap8cgEeZkberz4BzteQAm7I2qswNn6+hlTwnvYpho2fryIl/ND59hgUCUAvwIdVpIYbPsH/l0mSAgyzhJzKT1qAYZSRW/ldAc5WkSpuIRn8Xx3Y+NkKUsYvJb3/qZvkBaijnFzLz0aAKkvKufyuAKcryAG3qIBzo2CN0xXkgvcizIuINU6XkRN+afXPiY413i8jN9zyavg+JSSABMhPgEFKZCo/awGKlMlWfleAd0vIGbfUAr/LDQkgAfIWoJdyWcunEeCpklnL7wpwsgQW+iqfJBNrnCyChf4E4MjExk4WwUQvjykPG3u7CDbc8smyoBTgfxIw5iABJACnAOJBgDcLELxIAAmgECSAIBbgeAGCFxs7nofgxUaP5yF4sdHX8xC8SAAJoBDIBZiD4MVGX81B8CIBJIBC4Bbg5RwELxJAAjyD4EUCsAsw8uIZBC8SQAIoBHIBZiF4sZHnsxC8SABy/gG/K74QLiq7OgAAAABJRU5ErkJggg==</data>
+      <key>IgnoreManifestScope</key>
+      <true/>
+      <key>IsRemovable</key>
+      <true/>
+      <key>Label</key>
+      <string>Kalkan Ayarlari</string>
+      <key>PayloadDescription</key>
+      <string>Kalkan Ayarlari Ana Ekran Kisayolu</string>
+      <key>PayloadDisplayName</key>
+      <string>Kalkan Ayarlari</string>
+      <key>PayloadIdentifier</key>
+      <string>com.odakkalkan.webclip.settings</string>
+      <key>PayloadType</key>
+      <string>com.apple.webClip.managed</string>
+      <key>PayloadUUID</key>
+      <string>4A1B8E10-7D21-4E2A-9F11-100000000004</string>
+      <key>PayloadVersion</key>
+      <integer>1</integer>
+      <key>Precomposed</key>
+      <true/>
+      <key>URL</key>
+      <string>https://www.instagram.com/?odak_ayarlar=1</string>
+    </dict>
+  </array>
+  <key>PayloadDescription</key>
+  <string>Instagram, YouTube ve TikTok icin Kesfetsiz / Reelssiz temiz Ana Ekran kisayollari ve Kalkan Ayarlari ikonu ekler.</string>
+  <key>PayloadDisplayName</key>
+  <string>OdakKalkan Ana Ekran Kisayollari</string>
+  <key>PayloadIdentifier</key>
+  <string>com.odakkalkan.profile.main</string>
+  <key>PayloadRemovalDisallowed</key>
+  <false/>
+  <key>PayloadType</key>
+  <string>Configuration</string>
+  <key>PayloadUUID</key>
+  <string>4A1B8E10-7D21-4E2A-9F11-100000000000</string>
+  <key>PayloadVersion</key>
+  <integer>1</integer>
+</dict>
+</plist>

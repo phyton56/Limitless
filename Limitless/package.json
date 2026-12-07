@@ -1,0 +1,11 @@
+{
+  "name": "odak-kalkan",
+  "version": "1.0.0",
+  "description": "iPhone (iOS) ve Safari için kişisel anti-doomscroll filtre ve irade kilidi sistemi",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "license": "MIT"
+}

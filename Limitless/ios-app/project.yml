@@ -1,0 +1,22 @@
+name: OdakKalkan
+options:
+  bundleIdPrefix: com.odakkalkan
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  OdakKalkanApp:
+    type: application
+    platform: iOS
+    sources:
+      - path: OdakKalkanApp
+      - path: ../dist/extension/content.js
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.odakkalkan.app
+        INFOPLIST_FILE: OdakKalkanApp/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SWIFT_VERSION: "5.9"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        CODE_SIGNING_ALLOWED: NO
+        CODE_SIGNING_REQUIRED: NO

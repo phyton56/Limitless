@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "OdakKalkan - Anti-Doomscroll",
+  "version": "1.0.0",
+  "description": "Instagram, YouTube ve TikTok uzerinde Kesfet, Reels, Shorts ve algoritmik onerileri engeller.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "*://*.instagram.com/*",
+    "*://*.youtube.com/*",
+    "*://*.tiktok.com/*"
+  ],
+  "icons": {
+    "128": "icons/icon-128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.instagram.com/*",
+        "*://*.youtube.com/*",
+        "*://*.tiktok.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}
